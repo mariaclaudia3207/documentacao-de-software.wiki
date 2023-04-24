@@ -1,4 +1,4 @@
-A documentação de um software é muito importante para que todos os envolvidos (desenvolvedores, gestores, usuários e tais como) saibam em que faze ele está, o que cada um tem que fazer e quais modificações devem ser realizadas. Isso deixa o trabalho muito mais otimizado, valoriza o tempo de quem contribui e torna o software muito mais profissional.
+A documentação de um software é muito importante para que todos os envolvidos (desenvolvedores, gestores, usuários etc) saibam em que fase ele está, o que cada um tem que fazer e quais modificações devem ser realizadas. Isso deixa o trabalho muito mais otimizado, valoriza o tempo de quem contribui e torna o software muito mais profissional.
 
 Aqui veremos os tipos mais comuns de documentação e como você pode planejar a do seu sistema :)
 
