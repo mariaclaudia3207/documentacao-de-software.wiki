@@ -2,7 +2,10 @@ A **documentação de um software** é muito importante para que todos os envolv
 
 :arrow_right: Aqui veremos os tipos mais comuns de documentação e como você pode planejar a do seu sistema :upside_down_face:
 
-:radio_button: Algumas referências para embasamento:
+
+***
+
+:radio_button:Algumas referências para embasamento:
 
 :small_blue_diamond: ORAGUI, D. Software Documentation Best Practices [With Examples]. Helpjuice, 2022. Disponível em: <https://helpjuice.com/blog/software-documentation>. Acesso em: 28/03/2023.
 
